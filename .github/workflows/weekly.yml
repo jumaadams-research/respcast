@@ -1,0 +1,86 @@
+name: weekly-forecast
+
+# NHSN data are released Wednesdays; hub submissions are due Wednesday 11pm ET.
+# Run Wednesday 20:00 UTC (3pm ET), after the release, then publish the site.
+on:
+  schedule:
+    - cron: "0 20 * * 3"
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: "Reference date override (YYYY-MM-DD, a Saturday)"
+        required: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: weekly-forecast
+  cancel-in-progress: false
+
+jobs:
+  forecast:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements.txt
+
+      - name: Unit tests
+        run: python -m pytest -q tests
+
+      - name: Pull hub target data + hub ensemble/baseline forecasts (sparse)
+        run: |
+          mkdir -p ../hubs && cd ../hubs
+          clone () {  # repo, extra sparse paths...
+            n=$(basename $1)
+            git clone -q --filter=blob:none --no-checkout https://github.com/$1 $n
+            cd $n && git sparse-checkout init --no-cone
+            printf '/target-data/\n' > .git/info/sparse-checkout
+            shift; for p in "$@"; do printf "/model-output/$p/\n" >> .git/info/sparse-checkout; done
+            git read-tree -mu HEAD; cd ..
+          }
+          clone cdcepi/FluSight-forecast-hub FluSight-ensemble FluSight-baseline
+          clone CDCgov/covid19-forecast-hub CovidHub-ensemble CovidHub-baseline
+          clone CDCgov/rsv-forecast-hub RSVHub-ensemble RSVHub-baseline
+
+      - name: Forecast, ensemble, score, build site assets
+        env:
+          RESPCAST_HUBS: ${{ github.workspace }}/../hubs
+        run: python scripts/live_weekly.py ${{ github.event.inputs.ref && format('--ref {0}', github.event.inputs.ref) || '' }}
+
+      - name: Commit forecasts + scorecard
+        run: |
+          git config user.name "respcast-bot"
+          git config user.email "respcast-bot@users.noreply.github.com"
+          git add model-output results/live results/backtest site/_generated
+          git commit -m "Weekly forecast $(date -u +%F)" || echo "nothing to commit"
+          git push
+
+      - uses: quarto-dev/quarto-actions/setup@v2
+      - name: Render site
+        run: quarto render site
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site/_site
+
+  deploy:
+    needs: forecast
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

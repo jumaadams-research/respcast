@@ -208,7 +208,9 @@ def winloss(S, out, model="RespCast", tag=""):
     cols = list(PATHOGENS) + ["all"]
     M = np.array([[heat.get((s, g, p), np.nan) for p in cols] for s, g in keys])
     fig, ax = plt.subplots(figsize=(6.5, 0.42 * len(keys) + 1))
-    ax.imshow(np.log2(M), cmap="RdYlGn_r", vmin=-0.8, vmax=0.8, aspect="auto")
+    ax.pcolormesh(np.arange(M.shape[1] + 1) - .5, np.arange(M.shape[0] + 1) - .5, np.log2(M),
+                  cmap="RdYlGn_r", vmin=-0.8, vmax=0.8, rasterized=False)
+    ax.set_xlim(-.5, M.shape[1] - .5); ax.set_ylim(M.shape[0] - .5, -.5)
     ax.set_xticks(range(len(cols)), [NAMES.get(c, "All") for c in cols])
     ax.set_yticks(range(len(keys)), [f"{s}: {g}" for s, g in keys], fontsize=8)
     for i in range(M.shape[0]):

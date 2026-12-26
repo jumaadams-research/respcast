@@ -1,0 +1,51 @@
+{
+  "reference_date": "2026-12-26",
+  "generated": "2026-12-26 09:59:21.513694+00:00",
+  "pathogens": {
+    "flu": {
+      "file": "model-output/flu/RespCast/2026-12-26-RespCast.csv",
+      "data_as_of": "2026-12-23",
+      "last_observed": "2026-12-19",
+      "stale_weeks": 0,
+      "weights": {
+        "flat-baseline": 0.055914483713010645,
+        "seasonal-baseline": 0.19223886022681416,
+        "arima": 0.09515640634658647,
+        "ets": 0.13558866490070898,
+        "lgbm-quantile": 0.27258243956377903,
+        "bayes-hier": 0.14158476819228,
+        "nhits-global": 0.10693437705682074
+      }
+    },
+    "covid": {
+      "file": "model-output/covid/RespCast/2026-12-26-RespCast.csv",
+      "data_as_of": "2026-12-23",
+      "last_observed": "2026-12-19",
+      "stale_weeks": 0,
+      "weights": {
+        "flat-baseline": 0.1032975804359941,
+        "seasonal-baseline": 0.13946793565029658,
+        "arima": 0.13519454392899685,
+        "ets": 0.14613806447421565,
+        "lgbm-quantile": 0.16782538963150806,
+        "bayes-hier": 0.2186703407695674,
+        "nhits-global": 0.08940614510942141
+      }
+    },
+    "rsv": {
+      "file": "model-output/rsv/RespCast/2026-12-26-RespCast.csv",
+      "data_as_of": "2026-12-23",
+      "last_observed": "2026-12-19",
+      "stale_weeks": 0,
+      "weights": {
+        "flat-baseline": 0.09080471508718216,
+        "seasonal-baseline": 0.17837330848105207,
+        "arima": 0.10930079748466175,
+        "ets": 0.1277514589747273,
+        "lgbm-quantile": 0.23933951997274716,
+        "bayes-hier": 0.10462468603837041,
+        "nhits-global": 0.14980551396125913
+      }
+    }
+  }
+}

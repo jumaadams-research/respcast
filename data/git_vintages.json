@@ -1,0 +1,11 @@
+{
+  "_about": "Weekly FluSight target-data releases missing from the hub's as_of file, recovered from the hub's git history: the last commit of target-data/target-hospital-admissions.csv before each Wednesday deadline. Keys are the release (as_of) dates.",
+  "path": "target-data/target-hospital-admissions.csv",
+  "commits": {
+    "2024-11-27": "1c8e1141e0809428693770e8914b2d7d51f314b5",
+    "2024-12-11": "47f76990a0cfba1cf226c7bc0087200777e77766",
+    "2025-01-08": "fd7109e8c1f6051cc399b4ca357541921bc14bf7",
+    "2025-01-22": "072369d30d6391bb53f624cffca675df86d77fb1",
+    "2025-12-03": "7e4db64792a200d70034ef0cb9e53a3d49344880"
+  }
+}

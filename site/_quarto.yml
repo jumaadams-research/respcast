@@ -1,0 +1,29 @@
+project:
+  type: website
+  output-dir: _site
+  resources: ["_generated/*.svg"]
+
+website:
+  title: "RespCast"
+  description: "Solo-built ensemble forecasts of US respiratory hospitalisations, benchmarked against the CDC forecast hubs"
+  navbar:
+    left:
+      - href: index.qmd
+        text: This week
+      - href: benchmark.qmd
+        text: Benchmark report
+      - href: methods.qmd
+        text: Methods
+    right:
+      - icon: github
+        href: https://github.com/jumaadams-research/respcast
+  page-footer:
+    center: "Data: CDC NHSN via the FluSight, COVID-19 and RSV forecast hubs. Forecasts are experimental and not public-health guidance."
+
+format:
+  html:
+    theme: [cosmo, styles.scss]
+    toc: true
+    toc-depth: 2
+    embed-resources: false
+    fig-align: center

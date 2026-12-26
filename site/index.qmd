@@ -1,0 +1,15 @@
+---
+title: "This week's forecasts"
+subtitle: "Weekly hospital admissions for influenza, COVID-19 and RSV — all 50 states, DC, Puerto Rico and the US, 1–4 weeks ahead"
+---
+
+::: {.callout-note}
+Updated automatically every Wednesday by GitHub Actions, after CDC releases new NHSN data.
+Shaded bands are 50% and 95% prediction intervals. Hub-format files are in `model-output/`.
+:::
+
+{{< include _generated/this_week.md >}}
+
+## Live track record
+
+{{< include _generated/live_scorecard.md >}}

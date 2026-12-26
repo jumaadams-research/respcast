@@ -1,0 +1,6 @@
+---
+title: "Can a solo-built ensemble match the CDC hubs?"
+subtitle: "Retrospective, revision-aware benchmark against every team in the FluSight, COVID-19 and RSV forecast hubs"
+---
+
+{{< include _generated/report_body.md >}}

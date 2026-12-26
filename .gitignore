@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+data/vintages.duckdb
+data/teams/
+data/tmp_teams/
+logs/
+results/_superseded/
+site/_site/
+site/.quarto/
+.ipynb_checkpoints/
+results/eval/scores.parquet
+results/eval/our_forecasts.parquet
+results/forecasts/
+site/_generated/*.png
+data/git_vintages/

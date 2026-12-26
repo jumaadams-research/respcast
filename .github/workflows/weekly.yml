@@ -43,13 +43,12 @@ jobs:
       - name: Pull hub target data + hub ensemble/baseline forecasts (sparse)
         run: |
           mkdir -p ../hubs && cd ../hubs
-          clone () {  # repo, extra sparse paths...
+          clone () {  # repo, then model folders to include
             n=$(basename $1)
-            git clone -q --filter=blob:none --no-checkout https://github.com/$1 $n
-            cd $n && git sparse-checkout init --no-cone
-            printf '/target-data/\n' > .git/info/sparse-checkout
-            shift; for p in "$@"; do printf "/model-output/$p/\n" >> .git/info/sparse-checkout; done
-            git read-tree -mu HEAD; cd ..
+            git clone -q --filter=blob:none --sparse https://github.com/$1 $n
+            shift; pats="/target-data/"; for p in "$@"; do pats="$pats /model-output/$p/"; done
+            git -C $n sparse-checkout set --no-cone $pats
+            ls $n/target-data
           }
           clone cdcepi/FluSight-forecast-hub FluSight-ensemble FluSight-baseline
           clone CDCgov/covid19-forecast-hub CovidHub-ensemble CovidHub-baseline

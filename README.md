@@ -55,8 +55,9 @@ scripts/
   make_site_assets.py
 .github/workflows/weekly.yml   Wednesdays 20:00 UTC: pull data, forecast, score, deploy site
 kaggle/            run N-HiTS on a Kaggle GPU with weekly refits
-model-output/      live hub-format submissions (first: reference date 2026-12-12)
-results/backtest/  every backtest forecast (needed for live ensemble weights)
+model-output/      live hub-format submissions, written by the weekly Action
+results/backtest/  backtest forecasts; the first Action run rebuilds the recent history the
+                   live ensemble needs (scripts/backtest.py regenerates the full set)
 site/              Quarto website (GitHub Pages)
 tests/             scoring tests
 ```
@@ -84,9 +85,14 @@ pytest -q
 
 ## Live operation
 
-Weekly runs began with reference date 2026-12-12. The "Done when" criterion of six weeks of live,
-auto-updating forecasts is met once the GitHub Action has run for six Wednesdays after the repo is
-pushed. The live scorecard on the site fills in as CDC publishes each target week.
+The pipeline was first run live for reference date 2026-12-12. On GitHub, the Action runs every
+Wednesday at 20:00 UTC; the "Done when" criterion of six weeks of live, auto-updating forecasts is
+met after six runs. The live scorecard on the site fills in as CDC publishes each target week.
+
+On a fresh clone the first run rebuilds the last 40 weeks of backtest forecasts that the ensemble
+weights and MinT need. The flat, seasonal, ARIMA, ETS and Bayesian components reproduce the
+published backtest exactly; LightGBM and N-HiTS are refit on slightly different dates, so their
+rebuilt forecasts differ a little.
 
 Data: CDC National Healthcare Safety Network via the three hubs. Forecasts are experimental and are
 not public-health guidance.

@@ -76,10 +76,18 @@ def ensure_history(ref):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--ref"); ap.add_argument("--no-refresh", action="store_true")
+    ap.add_argument("--force", action="store_true", help="re-forecast even if a submission exists")
     a = ap.parse_args()
     if not a.no_refresh:
         data.build_store(force=True)
     ref = pd.Timestamp(a.ref) if a.ref else next_reference_date()
+    done = [p for p in PATHOGENS
+            if (ROOT / "model-output" / p / "RespCast" / f"{ref.date()}-RespCast.csv").exists()]
+    if len(done) == len(PATHOGENS) and not a.force:
+        # A submitted forecast is a record: never silently overwrite it. Rebuild the site only.
+        print(f"forecasts for {ref.date()} already exist; rebuilding site only")
+        subprocess_site()
+        return
     ensure_history(ref)
     log = {"reference_date": str(ref.date()), "generated": str(pd.Timestamp.now(tz="UTC")), "pathogens": {}}
     for p in PATHOGENS:

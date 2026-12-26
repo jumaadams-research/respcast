@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
 "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="468pt" height="434.9pt" viewBox="0 0 468 434.9" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="468pt" height="434.88pt" viewBox="0 0 468 434.88" xmlns="http://www.w3.org/2000/svg" version="1.1">
 <metadata>
 <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
 <cc:Work>
 <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-<dc:date>2026-12-26T12:29:24.1</dc:date>
+<dc:date>2026-12-26T13:03:42.764666</dc:date>
 <dc:format>image/svg+xml</dc:format>
 <dc:creator>
 <cc:Agent>
-<dc:title>Matplotlib v3.1.2, https://matplotlib.org/</dc:title>
+<dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
 </cc:Agent>
 </dc:creator>
 </cc:Work>
@@ -336,41 +336,41 @@ L 0 3.5
 " style="stroke: #000000; stroke-width: 0.8"/>
 </defs>
 <g>
-<use xlink:href="#me8eb799cd0" x="146.1" y="407.1" style="stroke: #000000; stroke-width: 0.8"/>
+<use xlink:href="#me8eb799cd0" x="146.098798" y="407.079579" style="stroke: #000000; stroke-width: 0.8"/>
 </g>
 </g>
 <g id="text_1">
-<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="146.1" y="421.7" transform="rotate(-0 146.1 421.7)">Influenza</text>
+<text style="font-size: 10px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="146.098798" y="421.678017" transform="rotate(-0 146.098798 421.678017)">Influenza</text>
 </g>
 </g>
 <g id="xtick_2">
 <g id="line2d_2">
 <g>
-<use xlink:href="#me8eb799cd0" x="235.0" y="407.1" style="stroke: #000000; stroke-width: 0.8"/>
+<use xlink:href="#me8eb799cd0" x="234.984856" y="407.079579" style="stroke: #000000; stroke-width: 0.8"/>
 </g>
 </g>
 <g id="text_2">
-<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="235.0" y="421.7" transform="rotate(-0 235.0 421.7)">COVID-19</text>
+<text style="font-size: 10px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="234.984856" y="421.677236" transform="rotate(-0 234.984856 421.677236)">COVID-19</text>
 </g>
 </g>
 <g id="xtick_3">
 <g id="line2d_3">
 <g>
-<use xlink:href="#me8eb799cd0" x="323.9" y="407.1" style="stroke: #000000; stroke-width: 0.8"/>
+<use xlink:href="#me8eb799cd0" x="323.870913" y="407.079579" style="stroke: #000000; stroke-width: 0.8"/>
 </g>
 </g>
 <g id="text_3">
-<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="323.9" y="421.7" transform="rotate(-0 323.9 421.7)">RSV</text>
+<text style="font-size: 10px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="323.870913" y="421.677236" transform="rotate(-0 323.870913 421.677236)">RSV</text>
 </g>
 </g>
 <g id="xtick_4">
 <g id="line2d_4">
 <g>
-<use xlink:href="#me8eb799cd0" x="412.8" y="407.1" style="stroke: #000000; stroke-width: 0.8"/>
+<use xlink:href="#me8eb799cd0" x="412.756971" y="407.079579" style="stroke: #000000; stroke-width: 0.8"/>
 </g>
 </g>
 <g id="text_4">
-<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="412.8" y="421.7" transform="rotate(-0 412.8 421.7)">All</text>
+<text style="font-size: 10px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="412.756971" y="421.678017" transform="rotate(-0 412.756971 421.678017)">All</text>
 </g>
 </g>
 </g>
@@ -383,121 +383,121 @@ L -3.5 0
 " style="stroke: #000000; stroke-width: 0.8"/>
 </defs>
 <g>
-<use xlink:href="#m4606b33bfc" x="101.7" y="52.8" style="stroke: #000000; stroke-width: 0.8"/>
+<use xlink:href="#m4606b33bfc" x="101.655769" y="52.804684" style="stroke: #000000; stroke-width: 0.8"/>
 </g>
 </g>
 <g id="text_5">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end" x="94.7" y="55.8" transform="rotate(-0 94.7 55.8)">phase: decline</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: end" x="94.655769" y="55.844059" transform="rotate(-0 94.655769 55.844059)">phase: decline</text>
 </g>
 </g>
 <g id="ytick_2">
 <g id="line2d_6">
 <g>
-<use xlink:href="#m4606b33bfc" x="101.7" y="83.6" style="stroke: #000000; stroke-width: 0.8"/>
+<use xlink:href="#m4606b33bfc" x="101.655769" y="83.611196" style="stroke: #000000; stroke-width: 0.8"/>
 </g>
 </g>
 <g id="text_6">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end" x="94.7" y="86.7" transform="rotate(-0 94.7 86.7)">phase: growth</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: end" x="94.655769" y="86.650571" transform="rotate(-0 94.655769 86.650571)">phase: growth</text>
 </g>
 </g>
 <g id="ytick_3">
 <g id="line2d_7">
 <g>
-<use xlink:href="#m4606b33bfc" x="101.7" y="114.4" style="stroke: #000000; stroke-width: 0.8"/>
+<use xlink:href="#m4606b33bfc" x="101.655769" y="114.417709" style="stroke: #000000; stroke-width: 0.8"/>
 </g>
 </g>
 <g id="text_7">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end" x="94.7" y="117.5" transform="rotate(-0 94.7 117.5)">phase: low incidence</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: end" x="94.655769" y="117.457084" transform="rotate(-0 94.655769 117.457084)">phase: low incidence</text>
 </g>
 </g>
 <g id="ytick_4">
 <g id="line2d_8">
 <g>
-<use xlink:href="#m4606b33bfc" x="101.7" y="145.2" style="stroke: #000000; stroke-width: 0.8"/>
+<use xlink:href="#m4606b33bfc" x="101.655769" y="145.224222" style="stroke: #000000; stroke-width: 0.8"/>
 </g>
 </g>
 <g id="text_8">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end" x="94.7" y="148.3" transform="rotate(-0 94.7 148.3)">phase: peak (±2 wk)</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: end" x="94.655769" y="148.263597" transform="rotate(-0 94.655769 148.263597)">phase: peak (±2 wk)</text>
 </g>
 </g>
 <g id="ytick_5">
 <g id="line2d_9">
 <g>
-<use xlink:href="#m4606b33bfc" x="101.7" y="176.0" style="stroke: #000000; stroke-width: 0.8"/>
+<use xlink:href="#m4606b33bfc" x="101.655769" y="176.030734" style="stroke: #000000; stroke-width: 0.8"/>
 </g>
 </g>
 <g id="text_9">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end" x="94.7" y="179.1" transform="rotate(-0 94.7 179.1)">size: large states</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: end" x="94.655769" y="179.070109" transform="rotate(-0 94.655769 179.070109)">size: large states</text>
 </g>
 </g>
 <g id="ytick_6">
 <g id="line2d_10">
 <g>
-<use xlink:href="#m4606b33bfc" x="101.7" y="206.8" style="stroke: #000000; stroke-width: 0.8"/>
+<use xlink:href="#m4606b33bfc" x="101.655769" y="206.837247" style="stroke: #000000; stroke-width: 0.8"/>
 </g>
 </g>
 <g id="text_10">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end" x="94.7" y="209.9" transform="rotate(-0 94.7 209.9)">size: mid states</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: end" x="94.655769" y="209.876622" transform="rotate(-0 94.655769 209.876622)">size: mid states</text>
 </g>
 </g>
 <g id="ytick_7">
 <g id="line2d_11">
 <g>
-<use xlink:href="#m4606b33bfc" x="101.7" y="237.6" style="stroke: #000000; stroke-width: 0.8"/>
+<use xlink:href="#m4606b33bfc" x="101.655769" y="237.64376" style="stroke: #000000; stroke-width: 0.8"/>
 </g>
 </g>
 <g id="text_11">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end" x="94.7" y="240.7" transform="rotate(-0 94.7 240.7)">size: national</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: end" x="94.655769" y="240.683135" transform="rotate(-0 94.655769 240.683135)">size: national</text>
 </g>
 </g>
 <g id="ytick_8">
 <g id="line2d_12">
 <g>
-<use xlink:href="#m4606b33bfc" x="101.7" y="268.5" style="stroke: #000000; stroke-width: 0.8"/>
+<use xlink:href="#m4606b33bfc" x="101.655769" y="268.450272" style="stroke: #000000; stroke-width: 0.8"/>
 </g>
 </g>
 <g id="text_12">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end" x="94.7" y="271.5" transform="rotate(-0 94.7 271.5)">size: small states</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: end" x="94.655769" y="271.489647" transform="rotate(-0 94.655769 271.489647)">size: small states</text>
 </g>
 </g>
 <g id="ytick_9">
 <g id="line2d_13">
 <g>
-<use xlink:href="#m4606b33bfc" x="101.7" y="299.3" style="stroke: #000000; stroke-width: 0.8"/>
+<use xlink:href="#m4606b33bfc" x="101.655769" y="299.256785" style="stroke: #000000; stroke-width: 0.8"/>
 </g>
 </g>
 <g id="text_13">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end" x="94.7" y="302.3" transform="rotate(-0 94.7 302.3)">weeks ahead: 1</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: end" x="94.655769" y="302.29616" transform="rotate(-0 94.655769 302.29616)">weeks ahead: 1</text>
 </g>
 </g>
 <g id="ytick_10">
 <g id="line2d_14">
 <g>
-<use xlink:href="#m4606b33bfc" x="101.7" y="330.1" style="stroke: #000000; stroke-width: 0.8"/>
+<use xlink:href="#m4606b33bfc" x="101.655769" y="330.063298" style="stroke: #000000; stroke-width: 0.8"/>
 </g>
 </g>
 <g id="text_14">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end" x="94.7" y="333.1" transform="rotate(-0 94.7 333.1)">weeks ahead: 2</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: end" x="94.655769" y="333.102673" transform="rotate(-0 94.655769 333.102673)">weeks ahead: 2</text>
 </g>
 </g>
 <g id="ytick_11">
 <g id="line2d_15">
 <g>
-<use xlink:href="#m4606b33bfc" x="101.7" y="360.9" style="stroke: #000000; stroke-width: 0.8"/>
+<use xlink:href="#m4606b33bfc" x="101.655769" y="360.86981" style="stroke: #000000; stroke-width: 0.8"/>
 </g>
 </g>
 <g id="text_15">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end" x="94.7" y="363.9" transform="rotate(-0 94.7 363.9)">weeks ahead: 3</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: end" x="94.655769" y="363.909185" transform="rotate(-0 94.655769 363.909185)">weeks ahead: 3</text>
 </g>
 </g>
 <g id="ytick_12">
 <g id="line2d_16">
 <g>
-<use xlink:href="#m4606b33bfc" x="101.7" y="391.7" style="stroke: #000000; stroke-width: 0.8"/>
+<use xlink:href="#m4606b33bfc" x="101.655769" y="391.676323" style="stroke: #000000; stroke-width: 0.8"/>
 </g>
 </g>
 <g id="text_16">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end" x="94.7" y="394.7" transform="rotate(-0 94.7 394.7)">weeks ahead: 4</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: end" x="94.655769" y="394.715698" transform="rotate(-0 94.655769 394.715698)">weeks ahead: 4</text>
 </g>
 </g>
 </g>
@@ -512,158 +512,158 @@ L 457.2 407.1
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
 </g>
 <g id="text_17">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="146.1" y="54.9" transform="rotate(-0 146.1 54.9)">2.2</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="146.098798" y="54.882809" transform="rotate(-0 146.098798 54.882809)">2.24</text>
 </g>
 <g id="text_18">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="235.0" y="54.9" transform="rotate(-0 235.0 54.9)">1.1</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="234.984856" y="54.882809" transform="rotate(-0 234.984856 54.882809)">1.07</text>
 </g>
 <g id="text_19">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="323.9" y="54.9" transform="rotate(-0 323.9 54.9)">1.4</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="323.870913" y="54.882809" transform="rotate(-0 323.870913 54.882809)">1.38</text>
 </g>
 <g id="text_20">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="412.8" y="54.9" transform="rotate(-0 412.8 54.9)">1.8</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="412.756971" y="54.882809" transform="rotate(-0 412.756971 54.882809)">1.76</text>
 </g>
 <g id="text_21">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="146.1" y="85.7" transform="rotate(-0 146.1 85.7)">0.9</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="146.098798" y="85.689321" transform="rotate(-0 146.098798 85.689321)">0.92</text>
 </g>
 <g id="text_22">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="235.0" y="85.7" transform="rotate(-0 235.0 85.7)">1.3</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="234.984856" y="85.689321" transform="rotate(-0 234.984856 85.689321)">1.29</text>
 </g>
 <g id="text_23">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="323.9" y="85.7" transform="rotate(-0 323.9 85.7)">1.2</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="323.870913" y="85.689321" transform="rotate(-0 323.870913 85.689321)">1.20</text>
 </g>
 <g id="text_24">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="412.8" y="85.7" transform="rotate(-0 412.8 85.7)">1.0</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="412.756971" y="85.689321" transform="rotate(-0 412.756971 85.689321)">1.01</text>
 </g>
 <g id="text_25">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="146.1" y="116.5" transform="rotate(-0 146.1 116.5)">1.3</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="146.098798" y="116.495834" transform="rotate(-0 146.098798 116.495834)">1.27</text>
 </g>
 <g id="text_26">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="235.0" y="116.5" transform="rotate(-0 235.0 116.5)">1.2</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="234.984856" y="116.495834" transform="rotate(-0 234.984856 116.495834)">1.21</text>
 </g>
 <g id="text_27">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="323.9" y="116.5" transform="rotate(-0 323.9 116.5)">0.9</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="323.870913" y="116.495834" transform="rotate(-0 323.870913 116.495834)">0.91</text>
 </g>
 <g id="text_28">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="412.8" y="116.5" transform="rotate(-0 412.8 116.5)">1.2</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="412.756971" y="116.495834" transform="rotate(-0 412.756971 116.495834)">1.21</text>
 </g>
 <g id="text_29">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="146.1" y="147.3" transform="rotate(-0 146.1 147.3)">0.9</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="146.098798" y="147.302347" transform="rotate(-0 146.098798 147.302347)">0.94</text>
 </g>
 <g id="text_30">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="235.0" y="147.3" transform="rotate(-0 235.0 147.3)">1.2</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="234.984856" y="147.302347" transform="rotate(-0 234.984856 147.302347)">1.25</text>
 </g>
 <g id="text_31">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="323.9" y="147.3" transform="rotate(-0 323.9 147.3)">0.7</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="323.870913" y="147.302347" transform="rotate(-0 323.870913 147.302347)">0.71</text>
 </g>
 <g id="text_32">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="412.8" y="147.3" transform="rotate(-0 412.8 147.3)">1.0</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="412.756971" y="147.302347" transform="rotate(-0 412.756971 147.302347)">0.98</text>
 </g>
 <g id="text_33">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="146.1" y="178.1" transform="rotate(-0 146.1 178.1)">1.2</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="146.098798" y="178.108859" transform="rotate(-0 146.098798 178.108859)">1.20</text>
 </g>
 <g id="text_34">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="235.0" y="178.1" transform="rotate(-0 235.0 178.1)">1.2</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="234.984856" y="178.108859" transform="rotate(-0 234.984856 178.108859)">1.16</text>
 </g>
 <g id="text_35">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="323.9" y="178.1" transform="rotate(-0 323.9 178.1)">1.1</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="323.870913" y="178.108859" transform="rotate(-0 323.870913 178.108859)">1.06</text>
 </g>
 <g id="text_36">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="412.8" y="178.1" transform="rotate(-0 412.8 178.1)">1.2</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="412.756971" y="178.108859" transform="rotate(-0 412.756971 178.108859)">1.18</text>
 </g>
 <g id="text_37">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="146.1" y="208.9" transform="rotate(-0 146.1 208.9)">1.2</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="146.098798" y="208.915372" transform="rotate(-0 146.098798 208.915372)">1.25</text>
 </g>
 <g id="text_38">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="235.0" y="208.9" transform="rotate(-0 235.0 208.9)">1.1</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="234.984856" y="208.915372" transform="rotate(-0 234.984856 208.915372)">1.13</text>
 </g>
 <g id="text_39">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="323.9" y="208.9" transform="rotate(-0 323.9 208.9)">1.1</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="323.870913" y="208.915372" transform="rotate(-0 323.870913 208.915372)">1.11</text>
 </g>
 <g id="text_40">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="412.8" y="208.9" transform="rotate(-0 412.8 208.9)">1.2</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="412.756971" y="208.915372" transform="rotate(-0 412.756971 208.915372)">1.21</text>
 </g>
 <g id="text_41">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="146.1" y="239.7" transform="rotate(-0 146.1 239.7)">1.2</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="146.098798" y="239.721885" transform="rotate(-0 146.098798 239.721885)">1.24</text>
 </g>
 <g id="text_42">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="235.0" y="239.7" transform="rotate(-0 235.0 239.7)">1.2</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="234.984856" y="239.721885" transform="rotate(-0 234.984856 239.721885)">1.23</text>
 </g>
 <g id="text_43">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="323.9" y="239.7" transform="rotate(-0 323.9 239.7)">1.0</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="323.870913" y="239.721885" transform="rotate(-0 323.870913 239.721885)">1.04</text>
 </g>
 <g id="text_44">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="412.8" y="239.7" transform="rotate(-0 412.8 239.7)">1.2</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="412.756971" y="239.721885" transform="rotate(-0 412.756971 239.721885)">1.22</text>
 </g>
 <g id="text_45">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="146.1" y="270.5" transform="rotate(-0 146.1 270.5)">1.2</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="146.098798" y="270.528397" transform="rotate(-0 146.098798 270.528397)">1.24</text>
 </g>
 <g id="text_46">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="235.0" y="270.5" transform="rotate(-0 235.0 270.5)">1.1</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="234.984856" y="270.528397" transform="rotate(-0 234.984856 270.528397)">1.14</text>
 </g>
 <g id="text_47">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="323.9" y="270.5" transform="rotate(-0 323.9 270.5)">1.1</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="323.870913" y="270.528397" transform="rotate(-0 323.870913 270.528397)">1.13</text>
 </g>
 <g id="text_48">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="412.8" y="270.5" transform="rotate(-0 412.8 270.5)">1.2</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="412.756971" y="270.528397" transform="rotate(-0 412.756971 270.528397)">1.20</text>
 </g>
 <g id="text_49">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="146.1" y="301.3" transform="rotate(-0 146.1 301.3)">1.1</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="146.098798" y="301.33491" transform="rotate(-0 146.098798 301.33491)">1.10</text>
 </g>
 <g id="text_50">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="235.0" y="301.3" transform="rotate(-0 235.0 301.3)">1.2</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="234.984856" y="301.33491" transform="rotate(-0 234.984856 301.33491)">1.22</text>
 </g>
 <g id="text_51">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="323.9" y="301.3" transform="rotate(-0 323.9 301.3)">1.1</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="323.870913" y="301.33491" transform="rotate(-0 323.870913 301.33491)">1.09</text>
 </g>
 <g id="text_52">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="412.8" y="301.3" transform="rotate(-0 412.8 301.3)">1.1</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="412.756971" y="301.33491" transform="rotate(-0 412.756971 301.33491)">1.13</text>
 </g>
 <g id="text_53">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="146.1" y="332.1" transform="rotate(-0 146.1 332.1)">1.2</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="146.098798" y="332.141423" transform="rotate(-0 146.098798 332.141423)">1.18</text>
 </g>
 <g id="text_54">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="235.0" y="332.1" transform="rotate(-0 235.0 332.1)">1.2</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="234.984856" y="332.141423" transform="rotate(-0 234.984856 332.141423)">1.19</text>
 </g>
 <g id="text_55">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="323.9" y="332.1" transform="rotate(-0 323.9 332.1)">1.1</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="323.870913" y="332.141423" transform="rotate(-0 323.870913 332.141423)">1.12</text>
 </g>
 <g id="text_56">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="412.8" y="332.1" transform="rotate(-0 412.8 332.1)">1.2</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="412.756971" y="332.141423" transform="rotate(-0 412.756971 332.141423)">1.18</text>
 </g>
 <g id="text_57">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="146.1" y="362.9" transform="rotate(-0 146.1 362.9)">1.2</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="146.098798" y="362.947935" transform="rotate(-0 146.098798 362.947935)">1.24</text>
 </g>
 <g id="text_58">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="235.0" y="362.9" transform="rotate(-0 235.0 362.9)">1.2</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="234.984856" y="362.947935" transform="rotate(-0 234.984856 362.947935)">1.16</text>
 </g>
 <g id="text_59">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="323.9" y="362.9" transform="rotate(-0 323.9 362.9)">1.0</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="323.870913" y="362.947935" transform="rotate(-0 323.870913 362.947935)">1.02</text>
 </g>
 <g id="text_60">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="412.8" y="362.9" transform="rotate(-0 412.8 362.9)">1.2</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="412.756971" y="362.947935" transform="rotate(-0 412.756971 362.947935)">1.21</text>
 </g>
 <g id="text_61">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="146.1" y="393.8" transform="rotate(-0 146.1 393.8)">1.3</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="146.098798" y="393.754448" transform="rotate(-0 146.098798 393.754448)">1.28</text>
 </g>
 <g id="text_62">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="235.0" y="393.8" transform="rotate(-0 235.0 393.8)">1.2</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="234.984856" y="393.754448" transform="rotate(-0 234.984856 393.754448)">1.18</text>
 </g>
 <g id="text_63">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="323.9" y="393.8" transform="rotate(-0 323.9 393.8)">1.0</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="323.870913" y="393.754448" transform="rotate(-0 323.870913 393.754448)">1.03</text>
 </g>
 <g id="text_64">
-<text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="412.8" y="393.8" transform="rotate(-0 412.8 393.8)">1.2</text>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="412.756971" y="393.754448" transform="rotate(-0 412.756971 393.754448)">1.24</text>
 </g>
 <g id="text_65">
-<text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(180.5 19.4)">RespCast WIS ÷ hub ensemble WIS</text>
-<text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(172.4 31.4)">(&lt;1 green: we win · &gt;1 red: hub wins)</text>
+<text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif" transform="translate(180.467728 19.398693)">RespCast WIS ÷ hub ensemble WIS</text>
+<text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif" transform="translate(172.404447 31.401427)">(&lt;1 green: we win · &gt;1 red: hub wins)</text>
 </g>
 </g>
 </g>
 <defs>
 <clipPath id="pc7a25b4bfb">
-<rect x="101.7" y="37.4" width="355.5" height="369.7"/>
+<rect x="101.655769" y="37.401427" width="355.544231" height="369.678152"/>
 </clipPath>
 </defs>
 </svg>

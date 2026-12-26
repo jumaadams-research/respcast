@@ -136,15 +136,21 @@ def backtest_assets():
 
 
 def compact_svgs():
-    """Round SVG coordinates to 0.1 px (invisible) so figures stay small text files."""
+    """Shrink SVG figures to small text files: round path coordinates (only inside d="..."
+    and points="...") and give chart text a readable sans-serif fallback."""
     import re
-    num = re.compile(r"(-?\d+\.\d{2,})")
+    attr = re.compile(r'(\s(?:d|points)=")([^"]*)(")')
+    num = re.compile(r"-?\d+\.\d+")
+    font = "'DejaVu Sans', Nunito, 'Segoe UI', Arial, sans-serif"
     for f in GEN.glob("*.svg"):
         t = f.read_text()
-        t = num.sub(lambda m: f"{float(m.group(1)):.1f}", t)
+        for nd in (1, 0):                         # 0.1 px; whole px only if still large
+            t = attr.sub(lambda m: m.group(1) + num.sub(
+                lambda n: f"{float(n.group(0)):.{nd}f}", m.group(2)) + m.group(3), t)
+            if len(t) <= 60_000:
+                break
         t = re.sub(r"\n\s+", "\n", t)
-        if len(t) > 60_000:                      # still large: whole-pixel precision
-            t = re.sub(r"(-?\d+)\.\d\b", lambda m: str(round(float(m.group(0)))), t)
+        t = t.replace("'DejaVu Sans'", font) if "Nunito" not in t else t
         f.write_text(t)
 
 

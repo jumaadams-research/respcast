@@ -19,6 +19,18 @@ _DB = DATA / "vintages.duckdb"
 MAX_STALE = 2   # skip origins whose newest data is >2 weeks old (2025 shutdown)
 
 
+def _read_ts(pathogen: str) -> pd.DataFrame:
+    """A hub's snapshot file. Hubs have moved between .csv and .parquet, so accept both."""
+    base = (HUBS / PATHOGENS[pathogen]["hub"] / PATHOGENS[pathogen]["ts"]).with_suffix("")
+    for ext in (".parquet", ".csv"):
+        f = base.with_suffix(ext)
+        if f.exists():
+            d = pd.read_parquet(f) if ext == ".parquet" else pd.read_csv(f, dtype={"location": str})
+            d["location"] = d["location"].astype(str)
+            return d
+    raise FileNotFoundError(f"no time-series file at {base}.parquet or .csv")
+
+
 def _git_vintage_files():
     """Materialise the recovered flu releases listed in data/git_vintages.json from the
     hub's git history (cached as CSVs in data/git_vintages/)."""
@@ -49,8 +61,7 @@ def build_store(force: bool = False) -> None:
     con.execute("DROP TABLE IF EXISTS obs")
     frames = []
     for p, cfg in PATHOGENS.items():
-        f = HUBS / cfg["hub"] / cfg["ts"]
-        d = pd.read_csv(f, dtype={"location": str}) if f.suffix == ".csv" else pd.read_parquet(f)
+        d = _read_ts(p)
         d = d[d["target"] == cfg["target"]].copy()
         d["pathogen"] = p
         frames.append(d[["pathogen", "as_of", "target_end_date", "location", "observation"]])
@@ -67,7 +78,7 @@ def build_store(force: bool = False) -> None:
     con.register("allobs", allobs)
     con.execute("CREATE TABLE obs AS SELECT * FROM allobs")
     # Population, recovered from the flu file's per-100k rate column.
-    fl = pd.read_csv(HUBS / PATHOGENS["flu"]["hub"] / PATHOGENS["flu"]["ts"], dtype={"location": str})
+    fl = _read_ts("flu")
     fl = fl[(fl.target == "wk inc flu hosp") & (fl.weekly_rate > 0)]
     pop = (fl.observation / fl.weekly_rate * 1e5).groupby(fl.location).median().round()
     con.register("pop", pop.rename("population").reset_index())
